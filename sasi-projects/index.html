@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Website Feedback Survey</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Website Feedback Survey</h1>
+    <p>We value your opinion. Please take a minute to share your thoughts.</p>
+  </header>
+
+  <nav aria-label="Main navigation">
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <form id="feedbackForm" action="#" method="post" novalidate>
+      <section aria-labelledby="personal-info">
+        <h2 id="personal-info">Personal information</h2>
+        <label for="fullname">Full name <span aria-hidden="true">*</span></label>
+        <input id="fullname" name="fullname" type="text" required>
+
+        <label for="email">Email address <span aria-hidden="true">*</span></label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="age">Age</label>
+        <input id="age" name="age" type="number" min="10" max="100" placeholder="10 - 100">
+      </section>
+
+      <section aria-labelledby="website-rating">
+        <h2 id="website-rating">Website rating</h2>
+
+        <fieldset>
+          <legend>Rate website design (1–10)</legend>
+          <label for="designRange">Design score</label>
+          <div class="range-row">
+            <input type="range" id="designRange" name="design" min="1" max="10" value="7" />
+            <output id="designOutput" aria-live="polite">7</output>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Content quality</legend>
+          <label><input type="radio" name="contentQuality" value="excellent" required> Excellent</label>
+          <label><input type="radio" name="contentQuality" value="good"> Good</label>
+          <label><input type="radio" name="contentQuality" value="average"> Average</label>
+          <label><input type="radio" name="contentQuality" value="poor"> Poor</label>
+        </fieldset>
+
+        <label for="mostVisited">Most visited page</label>
+        <select id="mostVisited" name="mostVisited">
+          <option value="home">Home</option>
+          <option value="blog">Blog</option>
+          <option value="products">Products</option>
+          <option value="contact">Contact</option>
+        </select>
+      </section>
+
+      <section aria-labelledby="suggestions">
+        <h2 id="suggestions">Suggestions</h2>
+        <label for="comments">Comments</label>
+        <textarea id="comments" name="comments" rows="5" placeholder="Share suggestions or issues you noticed"></textarea>
+
+        <label>
+          <input type="checkbox" id="contactMe" name="contactMe">
+          I agree to be contacted regarding my feedback
+        </label>
+      </section>
+
+      <button type="submit">Submit feedback</button>
+    </form>
+  </main>
+
+  <aside>
+    <p><strong>Why your feedback matters:</strong> Your feedback helps us improve our website experience for everyone.</p>
+  </aside>
+
+  <footer>
+    <p>© 2025 Website Survey</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
